@@ -1,0 +1,1 @@
+_**Tusked Elephants may attack if lingering for too long with them,unless if holding an acacia blossom or below 30% health**_ 
