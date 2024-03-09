@@ -1,0 +1,1 @@
+_**Bison can be stunned when charging by holding up a shield**_
