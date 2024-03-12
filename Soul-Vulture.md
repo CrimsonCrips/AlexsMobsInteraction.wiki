@@ -1,4 +1,4 @@
-
+_**Can now gain Soul Levels no matter what when attacking**_
 
 ||Will now Hunt||
 |----|----|----|

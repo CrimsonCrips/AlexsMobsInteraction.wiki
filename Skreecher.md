@@ -1,0 +1,1 @@
+_**Skreecher souls can be interacted into a Sculk Scriecher to allow it to spawn Wardens**_
