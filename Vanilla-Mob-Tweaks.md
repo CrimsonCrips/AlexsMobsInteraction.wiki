@@ -8,4 +8,4 @@ This is where all the changes to vanilla mobs are documented
 
 -Frogs now eat flies
 
--Frogs can be warped into a Warped Toad by feeding it 10 Maggots, 1 Mungus spores and Warped Fungi
+-Frogs can be warped into a Warped Toad by feeding it 10 Maggots, 2 Mungus spores and Warped Fungi
