@@ -8,7 +8,7 @@ _**Flies can be converted to Crimson Mosquitoes by doing the following**_
 
 -Bring them down using the new item, the swatter
 
--Drench them in blood using the Blood Sprayer (it will now only leave a fly at half health)
+-Drench them in blood using the Blood Sprayer (it must leave the fly at half a heart)
 
 -Feed them a Mungus Spore
 
