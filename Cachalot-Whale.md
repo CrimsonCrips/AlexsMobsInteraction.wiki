@@ -1,4 +1,4 @@
-_**Cachalot Whales can be stunned when holding up a shield**_
+_**Cachalot Whales can be stunned when charging by holding up a shield with the new Final Stand enchantment**_
 
 |             | Will Now Hunt For |            |
 |-------------|:-----------------:|-----------:|

@@ -1,6 +1,6 @@
 _**Tiger will not attack the Player if below 20% health, unless if attacked first**_
 
-_**Tigers can be stunned when pounced by holding up a shield**_
+_**Tigers can be stunned when being pounced by holding up a shield with the new Final Stand enchantment**_
 
 |                  | Will Now Hunt For |                     |
 |------------------|:-----------------:|--------------------:|

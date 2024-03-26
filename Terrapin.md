@@ -1,1 +1,1 @@
-_**Terrapin now takes small damages when stomped by the player**_
+_**Terrapin now takes damage when stomped by the player**_

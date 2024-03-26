@@ -1,1 +1,1 @@
-_**Bison can be stunned when charging by holding up a shield**_
+_**Bison can be stunned when charging by holding up a shield with the new Final Stand enchantment**_

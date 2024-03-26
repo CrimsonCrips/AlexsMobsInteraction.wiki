@@ -1,4 +1,4 @@
-_**Skelewags can be stunned when holding up a shield**_
+_**Skelewags can be stunned when charging by holding up a shield with the new Final Stand enchantment**_
 
 _**Skelewags now may attack EVERYTHING being vengeful scourges, apart from themselves or monsters**_
 
