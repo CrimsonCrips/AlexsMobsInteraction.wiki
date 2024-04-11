@@ -1,0 +1,1 @@
+**_Cosmaw lifting heavily-armored players causes them to be temporarily weakened which makes them unable to catch you again**_

@@ -1,5 +1,3 @@
-_**Crimson Mosquitoes cannot attack Straddlers unless if they have blood stored up**_
-
 _**Crimson Mosquitoes have a chance of spawning with blood inside**_
 
 _**Crimson Mosquitoes can be warped into a Warped Mosco by first pacifying it with the new item, the swatter**_
