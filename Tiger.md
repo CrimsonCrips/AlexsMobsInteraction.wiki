@@ -2,6 +2,8 @@ _**Tiger will not attack the Player if below 20% health, unless if attacked firs
 
 _**Tigers can be stunned when being pounced by holding up a shield with the new Final Stand enchantment**_
 
+_**Tigers Blessing now allows the player to be invisible when sneaking**_
+
 |                  | Will Now Hunt For |                     |
 |------------------|:-----------------:|--------------------:|
 | Banana Slug      |     Blue Jay      |                     |
