@@ -7,6 +7,8 @@ _**Changed the particles when converting to a Warped Mosco**_
 
 _**Crimson mosquitoes dont take damage from the Blood Sprayer**_
 
+_**[Goofy Mode] Multiplies when attached to any**_
+
 |        | Will Now Hunt |         |
 |--------|:-------------:|--------:|
 | Hoglin |   Dropbear    | Piglins |

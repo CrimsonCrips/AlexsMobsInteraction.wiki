@@ -1,5 +1,7 @@
 _**Banana Slugs can be sheared for bananas**_
 
+_**[Goofy Mode] Slip on a banana peel and insta-die**_
+
 |                           | Will Now Run From |                |
 |---------------------------|:-----------------:|---------------:|
 | Alligator Snapping Turtle |     Crocodile     |       Anaconda |
