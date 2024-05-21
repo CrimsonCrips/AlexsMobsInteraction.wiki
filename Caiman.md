@@ -1,7 +1,5 @@
 _**Untamed Caimans will attack any that are seen with their eggs**_
 
-_**Caimans will not attack when below 10% health unless if attacked**_
-
 
 |              | Will Now Hunt For           |              |
 |---------------------|:---------------------:|---------------------:|

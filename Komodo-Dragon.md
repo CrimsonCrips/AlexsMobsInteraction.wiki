@@ -1,7 +1,3 @@
-_**Komodo Dragon will not attack the Player if below 15% health, unless if attacked first**_ 
-
-
-
 |                  | Will Now Hunt For (During |                     |
 |------------------|:-------------------------:|--------------------:|
 | Banana Slug      |         Blue Jay          |              Caiman |
