@@ -6,6 +6,8 @@ This is where all the changes to vanilla mobs are documented
 
 # Frogs
 
--Frogs now eat flies
-
 -Frogs can be warped into a Warped Toad by feeding it 10 Maggots, 2 Mungus spores and Warped Fungi
+
+# Witches
+
+-Witches drink poison resistance potions when they have poison
