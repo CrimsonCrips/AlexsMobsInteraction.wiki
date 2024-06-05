@@ -1,3 +1,5 @@
+_**Komodo Dragons are friendlier when tamed**_(disabled by default)
+
 |                  |    Will Now Hunt     |                     |
 |------------------|:--------------------:|--------------------:|
 | Banana Slug      |       Blue Jay       |              Caiman |
