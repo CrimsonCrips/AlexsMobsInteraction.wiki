@@ -1,3 +1,3 @@
 **_Now cannot eat Warped Mosco_**
 
-**_Untamed Warped Toad cannot eat Tarantula Hawk**_
+**_Tamed Warped Toads wont eat any mobs unless if ordered to do so_**

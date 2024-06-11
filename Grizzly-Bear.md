@@ -1,6 +1,6 @@
 _**Tamed Grizzly Bears will now not attack other players(unless if attacked by the owner)**_
 
-_**Grizzly Bears will hunt entities if they haven't had honey in a while**_
+_**Grizzly Bears will rarely hunt prey**_
 
 _**Grizzlies can now be brushed off for hair when sated with honey**_
 
