@@ -1,6 +1,6 @@
 _**Mantis Shrimp may cannibalize on other mantis shrimp if below 30% health**_
 
-_** Mantis Shrimp may now attack players unless holding tropical fish or is below 10% health**_
+_** Mantis Shrimp may now attack players unless holding tropical fish**_
 
 
 

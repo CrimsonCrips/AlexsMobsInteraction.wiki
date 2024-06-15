@@ -1,4 +1,4 @@
-_**Will now seldomly cannbalize Bald Eagles if below 10% Health**_
+_**Will now seldomly cannbalize Bald Eagles that is below 10% Health**_
 
 |              | Will Now Hunt For           |              |
 |---------------------|:---------------------:|---------------------:|

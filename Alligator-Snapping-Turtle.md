@@ -1,7 +1,5 @@
 _**Alligator Snapping Turtles will now remain dormant during the day, But will still attack if attacked or near its mouth**_ 
 
-_**If below 10% health it will not attack players unless attacked first**_
-
 _**Moss accumulation is affected by Rain(Rain increases chance of moss)**_
 
 
