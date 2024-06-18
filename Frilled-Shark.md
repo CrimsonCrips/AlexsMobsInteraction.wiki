@@ -1,3 +1,4 @@
+_**Hunts the player when they have Exsanguination**_
 
 |              | Will Now Hunt For |              |
 |---------------------|:---------------------:|---------------------:|

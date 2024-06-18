@@ -1,5 +1,7 @@
 _**Crimson Mosquitoes have a chance of spawning with blood inside**_
 
+_**Crimson Mosquitoes cannot attack unless with blood, bloodless mobs (Straddlers, etc..)**_
+
 _**Crimson Mosquitoes can be warped into a Warped Mosco by first pacifying it with the new item, the swatter**_
 _**Then feeding it 3 Mungus spores and 10 Warped Fungi**_
 

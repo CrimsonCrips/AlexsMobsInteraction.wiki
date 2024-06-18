@@ -1,3 +1,4 @@
+**_Flying Fish Boot's leaping ability now is dependant on one's speed and angle_**
 
 |              | Will Now Run From           |              |
 |---------------------|:---------------------:|---------------------:|

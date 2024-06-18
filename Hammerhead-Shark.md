@@ -1,3 +1,5 @@
+_**Hunts the player when they have Exsanguination**_
+
 _**Hammerhead can be stunned when charging by holding up a shield with the new Final Stand enchantment**_
 
 |                                     | Will Now Hunt For |              |
