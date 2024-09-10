@@ -1,1 +1,0 @@
-**_New enchantment for Rocky Roller Chestplate that allows one to roll above liquids temporarily with the new 'Rolling Thunder' enchantment**_
